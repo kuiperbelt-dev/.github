@@ -1,6 +1,6 @@
 # The apps you've been missing on COSMIC™
 
-I'm Preston Brown. I moved from the Mac to COSMIC and kept missing things I was used to, so I started building them. If you came from a Mac or Windows, or you've been on Linux forever and don't feel like tinkering anymore, these are for you.
+I'm Preston Brown. I moved from the Mac to COSMIC and kept missing things I was used to, so I started building them. If you came from a Mac or Windows, or you just want a consistent set of apps that work out of the box and fit the way you already work, these are for you.
 
 They're free and open source, with packages for Pop!_OS, Ubuntu and Debian. Downloads and screenshots are on [kuiperbelt.dev](https://kuiperbelt.dev).
 
@@ -22,4 +22,4 @@ They're free and open source, with packages for Pop!_OS, Ubuntu and Debian. Down
 <tr><td><a href="https://kuiperbelt.dev/cad-studio/"><img src="https://kuiperbelt.dev/img/app-cad-studio.svg" width="40" alt=""></a></td><td><b><a href="https://kuiperbelt.dev/cad-studio/">CAD Studio</a></b><br>3D-printable parts from a description</td><td><a href="https://github.com/kuiperbelt-dev/cad-studio-cosmic">Source</a></td></tr>
 </table>
 
-Something broken, or something you're still missing? Open an issue on the app it's about.
+And if you like to tinker, it's all here. Take an app apart, build your own version, send me a pull request. If something's broken or still missing, open an issue on the app it's about.
