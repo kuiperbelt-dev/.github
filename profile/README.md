@@ -23,3 +23,5 @@ They're free and open source, with packages for Pop!_OS, Ubuntu and Debian. Down
 </p>
 
 And if you like to tinker, it's all here. Take an app apart, build your own version, send me a pull request. If something's broken or still missing, open an issue on the app it's about.
+
+These apps were written with substantial help from AI coding tools, and reviewed and tested by a human.
