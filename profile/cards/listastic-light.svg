@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 84" width="400" height="84"><rect x=".5" y=".5" width="399" height="83" rx="10" fill="#f6f8fa" stroke="#d1d9e0"/><svg x="16" y="16" width="52" height="52" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f9fb0"/><stop offset="1" stop-color="#124a5a"/></linearGradient>
+    <clipPath id="clip"><rect x="6" y="6" width="116" height="116" rx="28"/></clipPath>
+  </defs>
+  <rect x="6" y="6" width="116" height="116" rx="28" fill="url(#tile)"/>
+  <g clip-path="url(#clip)">
+    <ellipse cx="64" cy="64" rx="66" ry="25" transform="rotate(-24 64 64)" fill="none" stroke="#f4f7fd" stroke-opacity=".3" stroke-width="2.5"/>
+  </g>
+  <circle cx="26.5" cy="99.2" r="5.5" fill="#7fe0ee"/>
+  <rect x="29" y="22" width="70" height="84" rx="9" fill="#16213f"/>
+  <rect x="34" y="27" width="60" height="74" rx="5" fill="#f4f7fd"/>
+  <circle cx="48" cy="46" r="7" fill="#7fe0ee" stroke="#16213f" stroke-width="3"/>
+  <path d="M44.5 46l2.7 2.8 5-5.6" fill="none" stroke="#16213f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="61" y="43" width="26" height="6" rx="3" fill="#c3cee6"/>
+  <circle cx="48" cy="68" r="7" fill="none" stroke="#16213f" stroke-width="3"/>
+  <rect x="61" y="65" width="20" height="6" rx="3" fill="#c3cee6"/>
+  <circle cx="48" cy="90" r="7" fill="none" stroke="#16213f" stroke-width="3"/>
+  <rect x="61" y="87" width="24" height="6" rx="3" fill="#c3cee6"/>
+</svg><text x="84" y="38" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="18" font-weight="600" fill="#1f2328">Listastic</text><text x="84" y="61" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="14.5" fill="#59636e">To-do lists and reminders</text></svg>

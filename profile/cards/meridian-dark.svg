@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 84" width="400" height="84"><rect x=".5" y=".5" width="399" height="83" rx="10" fill="#151b23" stroke="#3d444d"/><svg x="16" y="16" width="52" height="52" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3467c8"/><stop offset="1" stop-color="#152a66"/></linearGradient>
+    <radialGradient id="glow" cx="64" cy="56" r="56" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffc978" stop-opacity=".3"/><stop offset="1" stop-color="#ffc978" stop-opacity="0"/></radialGradient>
+    <clipPath id="clip"><rect x="6" y="6" width="116" height="116" rx="28"/></clipPath>
+  </defs>
+  <rect x="6" y="6" width="116" height="116" rx="28" fill="url(#tile)"/>
+  <g clip-path="url(#clip)">
+    <rect x="6" y="6" width="116" height="116" fill="url(#glow)"/>
+    <ellipse cx="64" cy="64" rx="66" ry="25" transform="rotate(-24 64 64)" fill="none" stroke="#f4f7fd" stroke-opacity=".3" stroke-width="2.5"/>
+  </g>
+  <circle cx="101.5" cy="28.8" r="5.5" fill="#ffc978"/>
+  <path d="M54 88H74L77 102H51Z" fill="#c3cee6" stroke="#16213f" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M44 103H84" stroke="#16213f" stroke-width="11" stroke-linecap="round"/>
+  <path d="M44 103H84" stroke="#f4f7fd" stroke-width="6" stroke-linecap="round"/>
+  <rect x="23" y="29" width="82" height="60" rx="9" fill="#16213f"/>
+  <path d="M34 35H64V83H34A5 5 0 0 1 29 78V40A5 5 0 0 1 34 35Z" fill="#f4f7fd"/>
+  <path d="M64 35H94A5 5 0 0 1 99 40V78A5 5 0 0 1 94 83H64Z" fill="#c3cee6"/>
+  <path d="M64 42A17 17 0 0 0 64 76Z" fill="#16213f"/>
+  <path d="M64 42A17 17 0 0 1 64 76Z" fill="#ffc978"/>
+</svg><text x="84" y="38" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="18" font-weight="600" fill="#f0f6fc">Meridian</text><text x="84" y="61" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="14.5" fill="#9198a1">Display calibration</text></svg>
