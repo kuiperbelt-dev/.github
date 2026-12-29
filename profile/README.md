@@ -1,8 +1,12 @@
 # The apps you've been missing on COSMIC™
 
-I'm Preston Brown. I moved from the Mac to COSMIC and kept missing things I was used to, so I started building them. If you came from a Mac or Windows, or you just want a consistent set of apps that work out of the box and fit the way you already work, these are for you.
+I'm Preston Brown. I really like COSMIC. It's fast and simple, and it doesn't track you. When I moved over from the Mac, there were a few more things I wanted that it doesn't come with yet, so I started making them.
 
-They're free and open source, with packages for Pop!_OS, Ubuntu and Debian. Downloads and screenshots are on [kuiperbelt.dev](https://kuiperbelt.dev).
+These apps are for anyone else who'd like those things too. Use one, use them all, or just use COSMIC as it comes. If you came from a Mac or Windows, or you just want a consistent set of apps that work out of the box and fit the way you already work, these are for you.
+
+Everything here is open source. If any of it is ever useful to the people who make COSMIC, I'd be delighted.
+
+They're free, with packages for Pop!_OS, Ubuntu and Debian. Downloads and screenshots are on [kuiperbelt.dev](https://kuiperbelt.dev).
 
 <p>
 <a href="https://kuiperbelt.dev/sextant/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kuiperbelt-dev/.github/main/profile/cards/sextant-dark.svg"><img src="https://raw.githubusercontent.com/kuiperbelt-dev/.github/main/profile/cards/sextant-light.svg" width="380" alt="Sextant: Find and open anything"></picture></a>
