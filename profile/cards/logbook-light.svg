@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 84" width="400" height="84"><rect x=".5" y=".5" width="399" height="83" rx="10" fill="#f6f8fa" stroke="#d1d9e0"/><svg x="16" y="16" width="52" height="52" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c8c84"/><stop offset="1" stop-color="#0b3a45"/></linearGradient>
+    <radialGradient id="glow" cx="64" cy="56" r="56" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#8ff0dc" stop-opacity=".3"/><stop offset="1" stop-color="#8ff0dc" stop-opacity="0"/></radialGradient>
+    <clipPath id="clip"><rect x="6" y="6" width="116" height="116" rx="28"/></clipPath>
+  </defs>
+  <rect x="6" y="6" width="116" height="116" rx="28" fill="url(#tile)"/>
+  <g clip-path="url(#clip)">
+    <rect x="6" y="6" width="116" height="116" fill="url(#glow)"/>
+    <ellipse cx="64" cy="64" rx="66" ry="25" transform="rotate(-24 64 64)" fill="none" stroke="#f4f7fd" stroke-opacity=".3" stroke-width="2.5"/>
+  </g>
+  <circle cx="101.5" cy="28.8" r="5.5" fill="#8ff0dc"/>
+  <path d="M74 90V113L82.5 106L91 113V90Z" fill="#ff9a7a" stroke="#16213f" stroke-width="4.5" stroke-linejoin="round"/>
+  <rect x="29" y="20" width="70" height="80" rx="10" fill="#16213f"/>
+  <path d="M39 25H46V95H39A5 5 0 0 1 34 90V30A5 5 0 0 1 39 25Z" fill="#8ff0dc"/>
+  <path d="M51 25H89A5 5 0 0 1 94 30V90A5 5 0 0 1 89 95H51Z" fill="#f4f7fd"/>
+  <path d="M57 61H62.5L68 46L76.5 76L82 61H88" fill="none" stroke="#16213f" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg><text x="84" y="38" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="18" font-weight="600" fill="#1f2328">Logbook</text><text x="84" y="61" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="14.5" fill="#59636e">See what went wrong on your computer</text></svg>
