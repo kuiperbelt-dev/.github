@@ -6,7 +6,7 @@ These apps are for anyone else who'd like those things too. Use one, use them al
 
 Everything here is open source. If any of it is ever useful to the people who make COSMIC, I'd be delighted.
 
-They're free, with packages for Pop!_OS, Ubuntu and Debian. Downloads and screenshots are on [kuiperbelt.dev](https://kuiperbelt.dev).
+They're free, with packages for Pop!_OS, Ubuntu, Debian and Fedora. Downloads and screenshots are on [kuiperbelt.dev](https://kuiperbelt.dev).
 
 <p>
 <a href="https://kuiperbelt.dev/sextant/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kuiperbelt-dev/.github/main/profile/cards/sextant-dark.svg"><img src="https://raw.githubusercontent.com/kuiperbelt-dev/.github/main/profile/cards/sextant-light.svg" width="380" alt="Sextant: Find and open anything"></picture></a>
