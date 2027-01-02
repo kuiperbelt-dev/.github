@@ -1,12 +1,12 @@
 # The apps you've been missing on COSMIC™
 
-I'm Preston Brown. I really like COSMIC. It's fast and simple, and it doesn't track you. When I moved over from the Mac, there were a few more things I wanted that it doesn't come with yet, so I started making them.
+I'm Preston Brown. I've been a software developer since the early 90s, and I was one of the original KDE authors (KOrganizer, DCOP, more). After years on the Mac I'm back on Linux, and I really like COSMIC. It's fast and simple, and it doesn't track you.
 
-These apps are for anyone else who'd like those things too. Use one, use them all, or just use COSMIC as it comes. If you came from a Mac or Windows, or you just want a consistent set of apps that work out of the box and fit the way you already work, these are for you.
+There were some things I was used to having that it doesn't come with yet, so I started making them. There are more than 20 now, which got a little out of hand. Use one, use them all, or just use COSMIC as it comes.
 
-Everything here is open source. If any of it is ever useful to the people who make COSMIC, I'd be delighted.
+A lot of people seem to be dabbling in Linux right now, and it can be a big change if you're used to a Mac or Windows. Many Linux apps are pretty technical, and I'm trying to avoid that here. If you're moving over, to COSMIC or really any other desktop, I hope this can be a bit of a safe haven. The apps are made for COSMIC, and a few of them work on other desktops too.
 
-They're free, with packages for Pop!_OS, Ubuntu, Debian and Fedora. Downloads and screenshots are on [kuiperbelt.dev](https://kuiperbelt.dev).
+Everything is free and open source, with packages for Pop!_OS, Ubuntu, Debian and Fedora. Downloads and screenshots are on [kuiperbelt.dev](https://kuiperbelt.dev).
 
 <p>
 <a href="https://kuiperbelt.dev/sextant/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kuiperbelt-dev/.github/main/profile/cards/sextant-dark.svg"><img src="https://raw.githubusercontent.com/kuiperbelt-dev/.github/main/profile/cards/sextant-light.svg" width="380" alt="Sextant: Find and open anything"></picture></a>
